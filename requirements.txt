@@ -1,0 +1,25 @@
+# Sign Language Recognition Requirements
+# Các thư viện cần thiết cho Nhận Diện Ngôn Ngữ Ký Hiệu
+
+# Core ML/DL libraries
+tensorflow>=2.13.0
+keras>=2.13.0
+numpy>=1.24.3
+scikit-learn>=1.3.0
+
+# Computer Vision
+opencv-python>=4.8.0
+mediapipe>=0.10.3
+
+# Data handling
+pandas>=2.0.3
+pillow>=10.0.0
+
+# Visualization
+matplotlib>=3.7.2
+seaborn>=0.12.2
+
+# Jupyter support (optional)
+jupyter>=1.0.0
+ipykernel>=6.25.0
+notebook>=7.0.0
